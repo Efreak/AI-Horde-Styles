@@ -1,0 +1,53 @@
+{
+  "3D Model": {
+    "prompt": "professional 3d model {p}, octane render, highly detailed, volumetric, dramatic lighting###ugly, deformed, noisy, low poly, blurry, painting"
+  },
+  "Analog Film": {
+    "prompt": "analog film photo {p}, faded film, desaturated, 35mm photo, grainy, vignette, vintage, Kodachrome, Lomography, stained, highly detailed, found footage###painting, drawing, illustration, glitch, deformed, mutated, cross-eyed, ugly, disfigured"
+  },
+  "Anime": {
+    "prompt": "anime artwork {p}, anime style, key visual, vibrant, studio anime, highly detailed###photo, deformed, black and white, realism, disfigured, low contrast"
+  },
+  "Cinematic": {
+    "prompt": "cinematic film still {p}, shallow depth of field, vignette, highly detailed, high budget, bokeh, cinemascope, moody, epic, gorgeous, film grain, grainy###anime, cartoon, graphic, text, painting, crayon, graphite, abstract, glitch, deformed, mutated, ugly, disfigured"
+  },
+  "Comic Book": {
+    "prompt": "comic {p}, graphic illustration, comic art, graphic novel art, vibrant, highly detailed###photograph, deformed, glitch, noisy, realistic, stock photo"
+  },
+  "Craft Clay": {
+    "prompt": "play-doh style {p}, sculpture, clay art, centered composition, Claymation###sloppy, messy, grainy, highly detailed, ultra textured, photo"
+  },
+  "Digital Art": {
+    "prompt": "concept art {p}, digital artwork, illustrative, painterly, matte painting, highly detailed###photo, photorealistic, realism, ugly"
+  },
+  "Enhance": {
+    "prompt": "breathtaking {p}, award-winning, professional, highly detailed###ugly, deformed, noisy, blurry, distorted, grainy"
+  },
+  "Fantasy Art": {
+    "prompt": "ethereal fantasy concept art of {p}, magnificent, celestial, ethereal, painterly, epic, majestic, magical, fantasy art, cover art, dreamy###photographic, realistic, realism, 35mm film, dslr, cropped, frame, text, deformed, glitch, noise, noisy, off-center, deformed, cross-eyed, closed eyes, bad anatomy, ugly, disfigured, sloppy, duplicate, mutated, black and white"
+  },
+  "Isometric": {
+    "prompt": "isometric style {p}, vibrant, beautiful, crisp, detailed, ultra detailed, intricate###deformed, mutated, ugly, disfigured, blur, blurry, noise, noisy, realistic, photographic"
+  },
+  "Line Art": {
+    "prompt": "line art drawing {p}, professional, sleek, modern, minimalist, graphic, line art, vector graphics###anime, photorealistic, 35mm film, deformed, glitch, blurry, noisy, off-center, deformed, cross-eyed, closed eyes, bad anatomy, ugly, disfigured, mutated, realism, realistic, impressionism, expressionism, oil, acrylic"
+  },
+  "Lowpoly": {
+    "prompt": "low-poly style {p}, low-poly game art, polygon mesh, jagged, blocky, wireframe edges, centered composition###noisy, sloppy, messy, grainy, highly detailed, ultra textured, photo"
+  },
+  "Neonpunk": {
+    "prompt": "neonpunk style {p}, cyberpunk, vaporwave, neon, vibes, vibrant, stunningly beautiful, crisp, detailed, sleek, ultramodern, magenta highlights, dark purple shadows, high contrast, cinematic, ultra detailed, intricate, professional###painting, drawing, illustration, glitch, deformed, mutated, cross-eyed, ugly, disfigured"
+  },
+  "Origami": {
+    "prompt": "origami style {p}, paper art, pleated paper, folded, origami art, pleats, cut and fold, centered composition###noisy, sloppy, messy, grainy, highly detailed, ultra textured, photo"
+  },
+  "Photographic": {
+    "prompt": "cinematic photo {p}, 35mm photograph, film, bokeh, professional, 4k, highly detailed###drawing, painting, crayon, sketch, graphite, impressionist, noisy, blurry, soft, deformed, ugly"
+  },
+  "Pixel Art": {
+    "prompt": "pixel-art {p}, low-res, blocky, pixel art style, 8-bit graphics###sloppy, messy, blurry, noisy, highly detailed, ultra textured, photo, realistic"
+  },
+  "Texture": {
+    "prompt": "texture {p} top down close-up###ugly, deformed, noisy, blurry"
+  }
+}
